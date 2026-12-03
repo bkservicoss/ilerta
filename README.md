@@ -32,6 +32,7 @@
 | Página | `index.html`: busca por cidade, mapa do Brasil com zoom, faixa de lojas parceiras, "Como funciona" e área do lojista. Responsiva e com modo escuro |
 | Mapa | Estados em vermelho onde o iLerta atua; ao aproximar, aparecem os municípios (hoje só **Espírito Santo**, com **Serra** e **Vitória**) |
 | Lojas parceiras | A faixa de logos lê do banco; todo Parceiro novo cadastrado na Área da Equipe (ERP) aparece sozinho, se tiver logo e plano vigente |
+| HUB | Decidido: o site **não** entra no BK Serviços HUB |
 | Autoria | Criado por Italo Leandro (BK Serviços & Sistemas) |
 | Identidade | Cores e logo do [guia de marca do iLerta](https://github.com/bkservicoss/ilerta-app/blob/main/identidade/GUIA_DE_MARCA.md) |
 | Aplicativo, banco e painel ERP | Ficam no repositório `ilerta-app` |
@@ -40,6 +41,7 @@
 
 ```
 ilerta/
+├── CLAUDE.md             instruções para o Claude
 ├── index.html            página
 ├── cobertura.json        estados e municípios (código IBGE) onde o iLerta atua
 ├── assets/
@@ -65,11 +67,9 @@ O site é servido pelo **GitHub Pages** a partir da branch `main` (raiz). Nada p
 ## Pendências
 
 - [ ] Aplicar a migração 046 no Supabase (projeto estava pausado) e ligar as logos que devem aparecer
-- [ ] Ligar o GitHub Pages (Settings > Pages > main / root)
 - [ ] Definir o domínio próprio (e configurar o DNS e o arquivo `CNAME`)
 - [ ] Link de download do app, contato e textos finais
 - [ ] Termos de Uso e Política de Privacidade (ver `ilerta-app/docs/juridico`)
-- [ ] Decidir se o site entra no BK Serviços HUB
 
 ---
 
