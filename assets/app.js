@@ -1,8 +1,8 @@
 (() => {
 "use strict";
 // ===== Configuração (a chave publicável é pública por desenho; os dados são protegidos pelo banco) =====
-const SUPABASE_URL = "https://mymbtkdvqhmzbgcippzi.supabase.co";
-const SUPABASE_KEY = "sb_publishable_omv0PIuHiD7IAqIk5sfjaA_cxlNevyh";
+const SUPABASE_URL = "https://nmrxdymgxqlgrgeizgso.supabase.co";
+const SUPABASE_KEY = "sb_publishable_oomuLRswW7UKZJQoE9Bu-g_ejRtVgZO";
 const NS = "http://www.w3.org/2000/svg";
 const $ = (s) => document.querySelector(s);
 

@@ -27,3 +27,6 @@ Site institucional do **iLerta** ("Seu alerta inteligente."): busca por cidade, 
 
 ## Publicação
 - Push na `main` publica o site. Testar antes com Playwright (página local) quando mexer no mapa.
+
+## Supabase
+- Só existem **duas bases**: BK Serviços (tudo da BK, inclusive o iLerta) e CFT. Uma nunca lê a outra. Não criar projeto novo por sistema.

@@ -66,7 +66,8 @@ O site é servido pelo **GitHub Pages** a partir da branch `main` (raiz). Nada p
 
 ## Pendências
 
-- [ ] Aplicar a migração 046 no Supabase (projeto estava pausado) e ligar as logos que devem aparecer
+- [x] Migração 046 aplicada; o site lê o projeto BK Serviços & Sistemas
+- [ ] Ligar no ERP (Parceiros > Dados > "Logo no site") as logos que devem aparecer
 - [ ] Definir o domínio próprio (e configurar o DNS e o arquivo `CNAME`)
 - [ ] Link de download do app, contato e textos finais
 - [ ] Termos de Uso e Política de Privacidade (ver `ilerta-app/docs/juridico`)
