@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>iLerta | Seu alerta inteligente.</title>
+<meta name="description" content="iLerta entrega os alertas das lojas do seu bairro na hora certa. Site em construção.">
+<meta name="theme-color" content="#FF6900">
+<link rel="icon" href="assets/logo_ilerta.png">
+<style>
+:root{--laranja:#FF6900;--laranja-vermelho:#E83B16;--vermelho:#991B26;--grafite:#292329;--fundo:#F6F4F5;--branco:#fff}
+@media (prefers-color-scheme:dark){:root{--fundo:#1d191d;--branco:#292329;--grafite:#F6F4F5;--vermelho:#ff8a6b}}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--fundo);color:var(--grafite);line-height:1.5}
+main{flex:1;display:flex;align-items:center;justify-content:center;padding:32px 16px}
+.cartao{max-width:560px;width:100%;background:var(--branco);border-radius:24px;padding:40px 28px;text-align:center;box-shadow:0 10px 40px rgba(41,35,41,.12);border-top:6px solid var(--laranja)}
+.cartao img{width:min(280px,70%);height:auto}
+h1{font-size:1.6rem;margin:20px 0 8px;color:var(--vermelho)}
+p{margin:0 0 14px}
+.selo{display:inline-block;margin-top:6px;padding:6px 16px;border-radius:999px;background:var(--laranja);color:#fff;font-weight:700;font-size:.9rem}
+.lista{list-style:none;padding:0;margin:22px 0 0;text-align:left;display:grid;gap:10px}
+.lista li{padding:12px 14px;border-radius:14px;background:var(--fundo)}
+.lista b{color:var(--laranja-vermelho)}
+footer{padding:20px 16px;text-align:center;font-size:.85rem;opacity:.75}
+</style>
+</head>
+<body>
+<main>
+  <section class="cartao">
+    <img src="assets/logo_ilerta.png" alt="iLerta" width="280" height="109">
+    <h1>Seu alerta inteligente.</h1>
+    <p>As lojas do seu bairro avisam você na hora certa, sem spam e sem precisar ficar procurando.</p>
+    <span class="selo">Site em construção</span>
+    <ul class="lista">
+      <li><b>Para clientes:</b> receba só os alertas das lojas perto de você e das suas favoritas.</li>
+      <li><b>Para lojistas:</b> programe suas promoções e fale com quem está por perto.</li>
+    </ul>
+  </section>
+</main>
+<footer>© iLerta · Uma criação da BK Serviços, Produção &amp; Comunicação</footer>
+</body>
+</html>
