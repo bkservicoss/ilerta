@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>Seu alerta inteligente.</strong><br>
-  Site institucional do iLerta (rascunho para reservar o endereço).
+  Site institucional do iLerta: mapa de onde já atuamos e logos das lojas parceiras.
 </p>
 
 <p align="center">
@@ -29,7 +29,10 @@
 
 | Item | Situação |
 |---|---|
-| Página | `index.html` única, "Site em construção", responsiva e com modo escuro |
+| Página | `index.html`: busca por cidade, mapa do Brasil com zoom, faixa de lojas parceiras, "Como funciona" e área do lojista. Responsiva e com modo escuro |
+| Mapa | Estados em vermelho onde o iLerta atua; ao aproximar, aparecem os municípios (hoje só **Espírito Santo**, com **Serra** e **Vitória**) |
+| Lojas parceiras | A faixa de logos lê do banco; todo Parceiro novo cadastrado na Área da Equipe (ERP) aparece sozinho, se tiver logo e plano vigente |
+| Autoria | Criado por Italo Leandro (BK Serviços & Sistemas) |
 | Identidade | Cores e logo do [guia de marca do iLerta](https://github.com/bkservicoss/ilerta-app/blob/main/identidade/GUIA_DE_MARCA.md) |
 | Aplicativo, banco e painel ERP | Ficam no repositório `ilerta-app` |
 
@@ -37,12 +40,23 @@
 
 ```
 ilerta/
-├── index.html        página de rascunho
+├── index.html            página
+├── cobertura.json        estados e municípios (código IBGE) onde o iLerta atua
 ├── assets/
+│   ├── estilo.css
+│   ├── app.js            mapa, busca e logos
+│   ├── brasil-estados.json     contornos simplificados (malha IBGE)
+│   ├── es-municipios.json      municípios do ES
 │   └── logo_ilerta.png
 ├── .nojekyll
 └── README.md
 ```
+
+## Como atualizar a cobertura e as logos
+
+- **Nova cidade ou estado:** edite `cobertura.json` (estado pela sigla; município pelo código IBGE, por exemplo Serra `3205002`, Vitória `3205309`). Para municípios de outro estado, é preciso acrescentar o arquivo de municípios dele em `assets/`.
+- **Logos:** vêm da função pública `site_partner_logos()` (migração 046 do `ilerta-app`), que entrega só nome e logo. No ERP, em Parceiros > Dados, "Logo no site" liga ou desliga cada loja. Parceiros que já existiam antes da migração começam ocultos.
+- A chave do Supabase usada pelo site é a **publicável** (pública por desenho); a proteção está nas regras do banco.
 
 ## Publicação
 
@@ -50,8 +64,10 @@ O site é servido pelo **GitHub Pages** a partir da branch `main` (raiz). Nada p
 
 ## Pendências
 
+- [ ] Aplicar a migração 046 no Supabase (projeto estava pausado) e ligar as logos que devem aparecer
+- [ ] Ligar o GitHub Pages (Settings > Pages > main / root)
 - [ ] Definir o domínio próprio (e configurar o DNS e o arquivo `CNAME`)
-- [ ] Textos finais, link de download do app e contato
+- [ ] Link de download do app, contato e textos finais
 - [ ] Termos de Uso e Política de Privacidade (ver `ilerta-app/docs/juridico`)
 - [ ] Decidir se o site entra no BK Serviços HUB
 

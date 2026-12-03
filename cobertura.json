@@ -1,0 +1,5 @@
+{
+  "_comentario": "Onde o iLerta ja atua. Estados por sigla; municipios por codigo IBGE. Para abrir uma cidade nova, acrescente o codigo na lista do estado.",
+  "estados": ["ES"],
+  "municipios": { "ES": ["3205002", "3205309"] }
+}

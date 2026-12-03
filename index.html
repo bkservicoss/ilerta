@@ -4,39 +4,79 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>iLerta | Seu alerta inteligente.</title>
-<meta name="description" content="iLerta entrega os alertas das lojas do seu bairro na hora certa. Site em construção.">
-<meta name="theme-color" content="#FF6900">
+<meta name="description" content="O iLerta avisa você, na hora certa, sobre as promoções das lojas perto de você. Veja onde já estamos.">
+<meta name="author" content="Italo Leandro">
+<meta name="theme-color" content="#292329">
 <link rel="icon" href="assets/logo_ilerta.png">
-<style>
-:root{--laranja:#FF6900;--laranja-vermelho:#E83B16;--vermelho:#991B26;--grafite:#292329;--fundo:#F6F4F5;--branco:#fff}
-@media (prefers-color-scheme:dark){:root{--fundo:#1d191d;--branco:#292329;--grafite:#F6F4F5;--vermelho:#ff8a6b}}
-*{box-sizing:border-box}
-body{margin:0;min-height:100vh;display:flex;flex-direction:column;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--fundo);color:var(--grafite);line-height:1.5}
-main{flex:1;display:flex;align-items:center;justify-content:center;padding:32px 16px}
-.cartao{max-width:560px;width:100%;background:var(--branco);border-radius:24px;padding:40px 28px;text-align:center;box-shadow:0 10px 40px rgba(41,35,41,.12);border-top:6px solid var(--laranja)}
-.cartao img{width:min(280px,70%);height:auto}
-h1{font-size:1.6rem;margin:20px 0 8px;color:var(--vermelho)}
-p{margin:0 0 14px}
-.selo{display:inline-block;margin-top:6px;padding:6px 16px;border-radius:999px;background:var(--laranja);color:#fff;font-weight:700;font-size:.9rem}
-.lista{list-style:none;padding:0;margin:22px 0 0;text-align:left;display:grid;gap:10px}
-.lista li{padding:12px 14px;border-radius:14px;background:var(--fundo)}
-.lista b{color:var(--laranja-vermelho)}
-footer{padding:20px 16px;text-align:center;font-size:.85rem;opacity:.75}
-</style>
+<link rel="stylesheet" href="assets/estilo.css">
 </head>
 <body>
+<div class="hero">
+  <div class="wrap">
+    <header class="topo">
+      <img src="assets/logo_ilerta.png" alt="iLerta" width="98" height="38">
+      <nav aria-label="Principal"><a href="#parceiros">Lojas</a><a href="#como">Como funciona</a><a href="#lojistas">Para lojistas</a></nav>
+    </header>
+    <h1>Seu alerta inteligente. <em>Veja onde o iLerta já chegou.</em></h1>
+    <p class="sub">As lojas do seu bairro avisam você na hora certa, sem spam. Digite sua cidade e descubra se já estamos por aí.</p>
+
+    <div class="busca">
+      <form id="busca" autocomplete="off">
+        <span class="ponto" aria-hidden="true"></span>
+        <input id="cidade" list="cidades" placeholder="Digite sua cidade" aria-label="Sua cidade" maxlength="60">
+        <datalist id="cidades"></datalist>
+        <button class="btn" type="submit">Ver</button>
+      </form>
+      <div id="resposta" class="resposta" role="status" aria-live="polite"></div>
+      <div class="palco">
+        <div id="dica" class="dica"></div>
+        <div class="zoom">
+          <button id="z-mais" type="button" aria-label="Aproximar">+</button>
+          <button id="z-menos" type="button" aria-label="Afastar">−</button>
+          <button id="z-br" type="button" aria-label="Ver o Brasil inteiro" title="Brasil">⌂</button>
+        </div>
+        <svg id="mapa" role="img" tabindex="0" aria-label="Mapa do Brasil. Em vermelho, os estados onde o iLerta atua. Aproxime para ver os municípios."></svg>
+        <div class="legenda"><span><i style="background:var(--disp)"></i>iLerta disponível</span><span><i style="background:var(--mapa)"></i>Em breve</span></div>
+      </div>
+      <div class="rodape-busca">Use a roda do mouse ou os dedos para aproximar e arrastar o mapa.</div>
+    </div>
+  </div>
+</div>
+
 <main>
-  <section class="cartao">
-    <img src="assets/logo_ilerta.png" alt="iLerta" width="280" height="109">
-    <h1>Seu alerta inteligente.</h1>
-    <p>As lojas do seu bairro avisam você na hora certa, sem spam e sem precisar ficar procurando.</p>
-    <span class="selo">Site em construção</span>
-    <ul class="lista">
-      <li><b>Para clientes:</b> receba só os alertas das lojas perto de você e das suas favoritas.</li>
-      <li><b>Para lojistas:</b> programe suas promoções e fale com quem está por perto.</li>
-    </ul>
+  <section class="faixa" id="parceiros" aria-labelledby="t-lojas">
+    <div class="wrap">
+      <h2 id="t-lojas">Lojas que já anunciam no iLerta</h2>
+      <div id="logos" class="logos" aria-live="polite"><p class="vazio">Carregando...</p></div>
+    </div>
+  </section>
+
+  <section id="como" aria-labelledby="t-como">
+    <div class="wrap">
+      <h2 id="t-como">Como funciona</h2>
+      <p class="lead">Do balcão da loja até o seu celular, na hora em que faz sentido.</p>
+      <div class="cartoes">
+        <div class="c"><b>1</b><h3>A loja programa</h3><p>O lojista agenda o aviso: a fornada saiu, o açaí chegou, a promoção acaba em 1 hora.</p></div>
+        <div class="c"><b>2</b><h3>Você recebe por perto</h3><p>Chegam só os alertas das lojas dentro do raio que você escolher e das suas favoritas.</p></div>
+        <div class="c"><b>3</b><h3>Você decide</h3><p>Toque em "Quero ir!" ou "Não tenho interesse hoje". Você silencia o que não quer.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="lojistas" aria-labelledby="t-lojistas">
+    <div class="wrap">
+      <div class="lojista">
+        <h2 id="t-lojistas">Tem uma loja?</h2>
+        <p class="lead">Anuncie para quem está perto de você. O plano de parceiro é contratado com a BK Serviços &amp; Sistemas, desenvolvedora do iLerta.</p>
+        <p><strong>Em breve o aplicativo estará disponível para download aqui.</strong></p>
+      </div>
+    </div>
   </section>
 </main>
-<footer>© iLerta · Uma criação da BK Serviços, Produção &amp; Comunicação</footer>
+
+<footer>
+  <div class="wrap">© iLerta · Seu alerta inteligente.<br>Criado por Italo Leandro · BK Serviços &amp; Sistemas</div>
+</footer>
+<script src="assets/app.js"></script>
 </body>
 </html>
