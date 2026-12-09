@@ -75,3 +75,5 @@ O site é servido pelo **GitHub Pages** a partir da branch `main` (raiz). Nada p
 ---
 
 <p align="center"><sub>Projeto privado · BK Serviços, Produção &amp; Comunicação</sub></p>
+
+> Dezembro/2026: o site avisa, em faixa no topo, na seção de lojistas e no rodapé, que o iLerta está em desenvolvimento.
