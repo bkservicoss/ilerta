@@ -22,6 +22,10 @@ Site institucional do **iLerta** ("Seu alerta inteligente."): busca por cidade, 
 - Rodapé: "Criado por Italo Leandro · BK Serviços & Sistemas".
 - Não inventar números, depoimentos nem clientes.
 
+## Padrões da BK
+- **Link para a BK:** a barra superior leva **"BK Serviços ↗"** para `https://bkservicoss.com.br/`, em nova aba, no computador e no celular. Não remover.
+- **Link de divulgação para WhatsApp:** tags `og:`/`twitter:` no `index.html` e imagem `assets/og-ilerta.jpg` (1200 × 630). A rotina `.github/workflows/divulgacao.yml` grava o que for salvo na Área da Equipe (módulo `ilerta`), depois da migração `014` do `bkservicoss.github.io`.
+
 ## README
 - Manter o padrão BK (logo, selos, Sumário, tabelas, pendências com `- [ ]`, rodapé da BK). Atualizar a cada mudança no repositório.
 

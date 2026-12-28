@@ -10,6 +10,9 @@ header.topo img{height:38px;width:auto}
 header.topo nav{display:flex;gap:18px;font-weight:600;font-size:.95rem}
 header.topo nav a{text-decoration:none;opacity:.85}
 header.topo nav a:hover{opacity:1;color:var(--laranja-v)}
+header.topo nav{margin-left:auto}
+header.topo .link-bk{margin-left:18px;font-weight:700;font-size:.95rem;text-decoration:none;color:#ffb089;white-space:nowrap}
+header.topo .link-bk:hover{text-decoration:underline}
 @media(max-width:560px){header.topo nav{display:none}}
 .hero{background:linear-gradient(160deg,var(--grafite) 0%,#3b2630 55%,var(--vermelho) 100%);color:#fff;padding:0 0 64px;margin-bottom:-24px}
 @media (prefers-color-scheme:dark){.hero{background:linear-gradient(160deg,#120f12 0%,#2a1a22 60%,#6e1a24 100%)}}

@@ -49,7 +49,11 @@ ilerta/
 │   ├── app.js            mapa, busca e logos
 │   ├── brasil-estados.json     contornos simplificados (malha IBGE)
 │   ├── es-municipios.json      municípios do ES
+│   ├── og-ilerta.jpg           prévia do link, 1200 × 630
 │   └── logo_ilerta.png
+├── .github/
+│   ├── divulgacao.py           cópia do script da Prévia do WhatsApp
+│   └── workflows/divulgacao.yml   rotina a cada 30 min
 ├── .nojekyll
 └── README.md
 ```
@@ -59,6 +63,13 @@ ilerta/
 - **Nova cidade ou estado:** edite `cobertura.json` (estado pela sigla; município pelo código IBGE, por exemplo Serra `3205002`, Vitória `3205309`). Para municípios de outro estado, é preciso acrescentar o arquivo de municípios dele em `assets/`.
 - **Logos:** vêm da função pública `site_partner_logos()` (migração 046 do `ilerta-app`), que entrega só nome e logo. No ERP, em Parceiros > Dados, "Logo no site" liga ou desliga cada loja. Parceiros que já existiam antes da migração começam ocultos.
 - A chave do Supabase usada pelo site é a **publicável** (pública por desenho); a proteção está nas regras do banco.
+
+## Padrões da BK
+
+| Padrão | Como está |
+|---|---|
+| Barra superior | Link **BK Serviços ↗**, no computador e no celular |
+| Prévia do WhatsApp | Tags `og:`/`twitter:` no `index.html`; edição pela Área da Equipe da BK pendente (migração `014` do `bkservicoss.github.io`) |
 
 ## Publicação
 
